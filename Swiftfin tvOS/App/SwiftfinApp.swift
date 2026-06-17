@@ -8,9 +8,13 @@
 
 import Defaults
 import SwiftUI
+import UIKit
 
 @main
 struct SwiftfinApp: App {
+
+    @UIApplicationDelegateAdaptor(AppDelegate.self)
+    private var appDelegate
 
     @StateObject
     private var valueObservation = ValueObservation()
